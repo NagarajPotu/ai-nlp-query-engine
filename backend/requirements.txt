@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+pdfplumber
+python-docx
+sentence-transformers
+faiss-cpu
+rapidfuzz
+python-multipart
